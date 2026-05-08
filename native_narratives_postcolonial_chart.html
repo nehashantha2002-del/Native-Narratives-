@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Native Narratives — Postcolonial Theory Chart</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,sans-serif;background:#f8f7f4;color:#1a1a1a;min-height:100vh;padding:1rem}
+:root{--bg:#ffffff;--bg2:#f4f2ef;--border:#e0ddd6;--text:#1a1a1a;--text2:#555;--text3:#888}
+.mod-card{background:var(--bg);border:0.5px solid var(--border);border-radius:12px;padding:12px;position:relative;overflow:hidden}
+.mod-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;border-radius:12px 12px 0 0}
+.m1::before{background:#185FA5}.m2::before{background:#3B6D11}.m3::before{background:#993C1D}.m4::before{background:#854F0B}.m5::before{background:#534AB7}
+.mod-num{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);margin-bottom:3px}
+.mod-title{font-size:12px;font-weight:600;line-height:1.3;margin-bottom:10px}
+.m1 .mod-title{color:#185FA5}.m2 .mod-title{color:#3B6D11}.m3 .mod-title{color:#993C1D}.m4 .mod-title{color:#854F0B}.m5 .mod-title{color:#534AB7}
+.ti{padding:7px 9px;border:0.5px solid transparent;border-radius:8px;margin-bottom:6px;cursor:pointer;transition:background .15s,border-color .15s}
+.ti:hover{background:#f0ede8;border-color:#ccc}
+.ti.lit{background:#dbeafe;border-color:#3b82f6}
+.ti-auth{font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--text3);margin-bottom:2px}
+.ti-name{font-size:12px;font-style:italic;color:var(--text);line-height:1.3;margin-bottom:5px}
+.ti-form{font-size:10px;display:inline-block;padding:1px 6px;border-radius:8px;background:#f0ede8;color:var(--text2);margin-bottom:4px;letter-spacing:.04em}
+.tags{display:flex;flex-wrap:wrap;gap:3px}
+.ctag{font-size:10px;padding:1px 7px;border-radius:8px;border:0.5px solid;font-weight:500;cursor:pointer;transition:opacity .15s}
+.ctag.dim{opacity:.3}
+.cn-wrap{display:flex;flex-wrap:wrap;gap:7px;justify-content:center}
+.cn{padding:6px 12px;border-radius:8px;border:0.5px solid;cursor:pointer;font-size:12px;font-weight:600;transition:all .15s}
+.cn:hover{filter:brightness(.9)}
+.cn.active{outline:2px solid currentColor;outline-offset:2px}
+.arr-row{display:flex;justify-content:space-around;padding:6px 48px;opacity:.2;font-size:13px;letter-spacing:4px;pointer-events:none}
+.theory-panel{background:#f4f2ef;border:0.5px solid #e0ddd6;border-radius:12px;padding:16px 20px;text-align:center}
+.th-label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#888;margin-bottom:12px;display:flex;align-items:center;justify-content:center;gap:8px}
+.th-label::before,.th-label::after{content:'';flex:1;height:0.5px;background:#ddd}
+.legend-row{display:flex;flex-wrap:wrap;gap:10px 18px;justify-content:center;margin-top:1rem;padding-top:12px;border-top:0.5px solid #e0ddd6}
+.leg{display:flex;align-items:center;gap:5px;font-size:11px;color:#555}
+.ldot{width:8px;height:8px;border-radius:50%;flex-shrink:0}
+.hint{text-align:center;font-size:11px;color:#888;margin:8px 0;font-style:italic}
+</style>
+</head>
+<body>
+<div style="max-width:1100px;margin:0 auto;padding:.5rem 0 2rem">
+
+<div style="text-align:center;margin-bottom:1.25rem;padding-bottom:1rem;border-bottom:0.5px solid #ddd">
+  <p style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#888;margin-bottom:5px">Digital Chart Assignment · Native Narratives</p>
+  <p style="font-size:22px;font-weight:600;color:#1a1a1a;margin-bottom:4px;line-height:1.3">Mapping native narratives through postcolonial theory</p>
+  <p style="font-size:12px;color:#555">Five modules · 14 texts · 8 theoretical concepts</p>
+</div>
+
+<div class="hint">↓ Click any text or concept node to reveal connections ↓</div>
+
+<div id="cw" style="position:relative">
+<svg id="cs" style="position:absolute;top:0;left:0;pointer-events:none;z-index:10;overflow:visible" width="0" height="0"></svg>
+
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px">
+
+<div class="mod-card m1">
+  <div class="mod-num">Module I</div>
+  <div class="mod-title">Postcolonial predicament &amp; native experiences</div>
+  <div class="ti" data-t="mcleod">
+    <div class="ti-auth">John McLeod</div>
+    <div class="ti-name">From Commonwealth to Postcolonial</div>
+    <div class="ti-form">Essay</div>
+    <div class="tags">
+      <span class="ctag" data-c="power" style="color:#854F0B;border-color:#EF9F27;background:#FAEEDA">Power</span>
+      <span class="ctag" data-c="decolon" style="color:#993C1D;border-color:#D85A30;background:#FAECE7">Decolonization</span>
+      <span class="ctag" data-c="othering" style="color:#3C3489;border-color:#7F77DD;background:#EEEDFE">Othering</span>
+    </div>
+  </div>
+  <div class="ti" data-t="nayar">
+    <div class="ti-auth">Pramod K. Nayar</div>
+    <div class="ti-name">Chapter 6: Postcolonial Theory</div>
+    <div class="ti-form">Essay</div>
+    <div class="tags">
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+      <span class="ctag" data-c="rep" style="color:#3B6D11;border-color:#639922;background:#EAF3DE">Representation</span>
+      <span class="ctag" data-c="margin" style="color:#993556;border-color:#D4537E;background:#FBEAF0">Marginalization</span>
+    </div>
+  </div>
+</div>
+
+<div class="mod-card m2">
+  <div class="mod-num">Module II</div>
+  <div class="mod-title">Native American &amp; Native Canadian writings</div>
+  <div class="ti" data-t="campbell">
+    <div class="ti-auth">Maria Campbell</div>
+    <div class="ti-name">Half Breed</div>
+    <div class="ti-form">Memoir</div>
+    <div class="tags">
+      <span class="ctag" data-c="memory" style="color:#185FA5;border-color:#378ADD;background:#E6F1FB">Memory</span>
+      <span class="ctag" data-c="margin" style="color:#993556;border-color:#D4537E;background:#FBEAF0">Marginalization</span>
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+    </div>
+  </div>
+  <div class="ti" data-t="atwood">
+    <div class="ti-auth">Margaret Atwood</div>
+    <div class="ti-name">To the Animals of the Country</div>
+    <div class="ti-form">Poem</div>
+    <div class="tags">
+      <span class="ctag" data-c="othering" style="color:#3C3489;border-color:#7F77DD;background:#EEEDFE">Othering</span>
+      <span class="ctag" data-c="resist" style="color:#A32D2D;border-color:#E24B4A;background:#FCEBEB">Resistance</span>
+      <span class="ctag" data-c="rep" style="color:#3B6D11;border-color:#639922;background:#EAF3DE">Representation</span>
+    </div>
+  </div>
+  <div class="ti" data-t="neruda">
+    <div class="ti-auth">Pablo Neruda</div>
+    <div class="ti-name">Tonight I Can Write (The Saddest Lines)</div>
+    <div class="ti-form">Poem</div>
+    <div class="tags">
+      <span class="ctag" data-c="memory" style="color:#185FA5;border-color:#378ADD;background:#E6F1FB">Memory</span>
+      <span class="ctag" data-c="resist" style="color:#A32D2D;border-color:#E24B4A;background:#FCEBEB">Resistance</span>
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+    </div>
+  </div>
+</div>
+
+<div class="mod-card m3">
+  <div class="mod-num">Module III</div>
+  <div class="mod-title">Latin American interests</div>
+  <div class="ti" data-t="moto">
+    <div class="ti-auth">Dir. Walter Salles</div>
+    <div class="ti-name">The Motorcycle Diaries</div>
+    <div class="ti-form">Film</div>
+    <div class="tags">
+      <span class="ctag" data-c="resist" style="color:#A32D2D;border-color:#E24B4A;background:#FCEBEB">Resistance</span>
+      <span class="ctag" data-c="margin" style="color:#993556;border-color:#D4537E;background:#FBEAF0">Marginalization</span>
+      <span class="ctag" data-c="power" style="color:#854F0B;border-color:#EF9F27;background:#FAEEDA">Power</span>
+    </div>
+  </div>
+  <div class="ti" data-t="marquez">
+    <div class="ti-auth">Gabriel García Márquez</div>
+    <div class="ti-name">Big Mama's Funeral</div>
+    <div class="ti-form">Story</div>
+    <div class="tags">
+      <span class="ctag" data-c="power" style="color:#854F0B;border-color:#EF9F27;background:#FAEEDA">Power</span>
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+      <span class="ctag" data-c="rep" style="color:#3B6D11;border-color:#639922;background:#EAF3DE">Representation</span>
+    </div>
+  </div>
+  <div class="ti" data-t="mistral">
+    <div class="ti-auth">Gabriela Mistral</div>
+    <div class="ti-name">Song of Death</div>
+    <div class="ti-form">Poem</div>
+    <div class="tags">
+      <span class="ctag" data-c="memory" style="color:#185FA5;border-color:#378ADD;background:#E6F1FB">Memory</span>
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+      <span class="ctag" data-c="margin" style="color:#993556;border-color:#D4537E;background:#FBEAF0">Marginalization</span>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<div class="arr-row">↓&nbsp;&nbsp;↓&nbsp;&nbsp;↓&nbsp;&nbsp;↓&nbsp;&nbsp;↓&nbsp;&nbsp;↓&nbsp;&nbsp;↓</div>
+
+<div class="theory-panel" id="tp">
+  <div class="th-label">Postcolonial theory — core concepts</div>
+  <div class="cn-wrap">
+    <div class="cn" id="cn-identity" data-c="identity" style="color:#0C447C;border-color:#1D9E75;background:#E1F5EE">Identity &amp; hybridity</div>
+    <div class="cn" id="cn-power" data-c="power" style="color:#633806;border-color:#EF9F27;background:#FAEEDA">Power &amp; hegemony</div>
+    <div class="cn" id="cn-resist" data-c="resist" style="color:#791F1F;border-color:#E24B4A;background:#FCEBEB">Resistance</div>
+    <div class="cn" id="cn-memory" data-c="memory" style="color:#0C447C;border-color:#378ADD;background:#E6F1FB">Memory &amp; trauma</div>
+    <div class="cn" id="cn-margin" data-c="margin" style="color:#72243E;border-color:#D4537E;background:#FBEAF0">Marginalization</div>
+    <div class="cn" id="cn-othering" data-c="othering" style="color:#26215C;border-color:#7F77DD;background:#EEEDFE">Othering</div>
+    <div class="cn" id="cn-rep" data-c="rep" style="color:#27500A;border-color:#639922;background:#EAF3DE">Representation</div>
+    <div class="cn" id="cn-decolon" data-c="decolon" style="color:#4A1B0C;border-color:#D85A30;background:#FAECE7">Decolonization</div>
+  </div>
+</div>
+
+<div class="arr-row">↑&nbsp;&nbsp;↑&nbsp;&nbsp;↑&nbsp;&nbsp;↑&nbsp;&nbsp;↑&nbsp;&nbsp;↑&nbsp;&nbsp;↑</div>
+
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+
+<div class="mod-card m4">
+  <div class="mod-num">Module IV</div>
+  <div class="mod-title">African writings</div>
+  <div class="ti" data-t="jonker">
+    <div class="ti-auth">Ingrid Jonker</div>
+    <div class="ti-name">The Child Who Was Shot Dead by Soldiers at Nyanga</div>
+    <div class="ti-form">Poem</div>
+    <div class="tags">
+      <span class="ctag" data-c="resist" style="color:#A32D2D;border-color:#E24B4A;background:#FCEBEB">Resistance</span>
+      <span class="ctag" data-c="othering" style="color:#3C3489;border-color:#7F77DD;background:#EEEDFE">Othering</span>
+      <span class="ctag" data-c="memory" style="color:#185FA5;border-color:#378ADD;background:#E6F1FB">Memory</span>
+    </div>
+  </div>
+  <div class="ti" data-t="adichie">
+    <div class="ti-auth">Chimamanda Adichie</div>
+    <div class="ti-name">The Danger of a Single Story</div>
+    <div class="ti-form">TED Talk</div>
+    <div class="tags">
+      <span class="ctag" data-c="rep" style="color:#3B6D11;border-color:#639922;background:#EAF3DE">Representation</span>
+      <span class="ctag" data-c="othering" style="color:#3C3489;border-color:#7F77DD;background:#EEEDFE">Othering</span>
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+    </div>
+  </div>
+  <div class="ti" data-t="achebe">
+    <div class="ti-auth">Chinua Achebe</div>
+    <div class="ti-name">Things Fall Apart</div>
+    <div class="ti-form">Novel</div>
+    <div class="tags">
+      <span class="ctag" data-c="decolon" style="color:#993C1D;border-color:#D85A30;background:#FAECE7">Decolonization</span>
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+      <span class="ctag" data-c="power" style="color:#854F0B;border-color:#EF9F27;background:#FAEEDA">Power</span>
+    </div>
+  </div>
+</div>
+
+<div class="mod-card m5">
+  <div class="mod-num">Module V</div>
+  <div class="mod-title">Rest of the world</div>
+  <div class="ti" data-t="brath">
+    <div class="ti-auth">Edward Kamau Brathwaite</div>
+    <div class="ti-name">Bread</div>
+    <div class="ti-form">Poem</div>
+    <div class="tags">
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+      <span class="ctag" data-c="resist" style="color:#A32D2D;border-color:#E24B4A;background:#FCEBEB">Resistance</span>
+      <span class="ctag" data-c="memory" style="color:#185FA5;border-color:#378ADD;background:#E6F1FB">Memory</span>
+    </div>
+  </div>
+  <div class="ti" data-t="ferre">
+    <div class="ti-auth">Rosario Ferré</div>
+    <div class="ti-name">The Youngest Doll</div>
+    <div class="ti-form">Story</div>
+    <div class="tags">
+      <span class="ctag" data-c="power" style="color:#854F0B;border-color:#EF9F27;background:#FAEEDA">Power</span>
+      <span class="ctag" data-c="resist" style="color:#A32D2D;border-color:#E24B4A;background:#FCEBEB">Resistance</span>
+      <span class="ctag" data-c="margin" style="color:#993556;border-color:#D4537E;background:#FBEAF0">Marginalization</span>
+    </div>
+  </div>
+  <div class="ti" data-t="dai">
+    <div class="ti-auth">Mamang Dai</div>
+    <div class="ti-name">Small Towns and the River</div>
+    <div class="ti-form">Novel</div>
+    <div class="tags">
+      <span class="ctag" data-c="memory" style="color:#185FA5;border-color:#378ADD;background:#E6F1FB">Memory</span>
+      <span class="ctag" data-c="identity" style="color:#0F6E56;border-color:#1D9E75;background:#E1F5EE">Identity</span>
+      <span class="ctag" data-c="decolon" style="color:#993C1D;border-color:#D85A30;background:#FAECE7">Decolonization</span>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<div class="legend-row">
+  <div class="leg"><div class="ldot" style="background:#1D9E75"></div>Identity &amp; hybridity</div>
+  <div class="leg"><div class="ldot" style="background:#EF9F27"></div>Power &amp; hegemony</div>
+  <div class="leg"><div class="ldot" style="background:#E24B4A"></div>Resistance</div>
+  <div class="leg"><div class="ldot" style="background:#378ADD"></div>Memory &amp; trauma</div>
+  <div class="leg"><div class="ldot" style="background:#D4537E"></div>Marginalization</div>
+  <div class="leg"><div class="ldot" style="background:#7F77DD"></div>Othering</div>
+  <div class="leg"><div class="ldot" style="background:#639922"></div>Representation</div>
+  <div class="leg"><div class="ldot" style="background:#D85A30"></div>Decolonization</div>
+</div>
+</div>
+
+<script>
+const TC={mcleod:['power','decolon','othering'],nayar:['identity','rep','margin'],campbell:['memory','margin','identity'],atwood:['othering','resist','rep'],neruda:['memory','resist','identity'],moto:['resist','margin','power'],marquez:['power','identity','rep'],mistral:['memory','identity','margin'],jonker:['resist','othering','memory'],adichie:['rep','othering','identity'],achebe:['decolon','identity','power'],brath:['identity','resist','memory'],ferre:['power','resist','margin'],dai:['memory','identity','decolon']};
+const CC={identity:'#1D9E75',power:'#EF9F27',resist:'#E24B4A',memory:'#378ADD',margin:'#D4537E',othering:'#7F77DD',rep:'#639922',decolon:'#D85A30'};
+const svg=document.getElementById('cs'),cw=document.getElementById('cw');
+let aT=null,aC=null;
+function clearAll(){while(svg.firstChild)svg.removeChild(svg.firstChild);document.querySelectorAll('.ti').forEach(e=>e.classList.remove('lit'));document.querySelectorAll('.cn').forEach(e=>e.classList.remove('active'));document.querySelectorAll('.ctag').forEach(e=>e.classList.remove('dim'));aT=null;aC=null;}
+function ctr(el){const wr=cw.getBoundingClientRect(),r=el.getBoundingClientRect();return{x:r.left+r.width/2-wr.left,y:r.top+r.height/2-wr.top};}
+function line(a,b,col){const p=document.createElementNS('http://www.w3.org/2000/svg','path'),my=(a.y+b.y)/2;p.setAttribute('d',`M${a.x} ${a.y} C${a.x} ${my},${b.x} ${my},${b.x} ${b.y}`);p.setAttribute('fill','none');p.setAttribute('stroke',col);p.setAttribute('stroke-width','1.5');p.setAttribute('stroke-opacity','0.55');const len=500;p.style.strokeDasharray=len+' '+len;p.style.strokeDashoffset=len;p.style.transition='stroke-dashoffset .4s ease';svg.appendChild(p);requestAnimationFrame(()=>p.style.strokeDashoffset=0);}
+function sizeSvg(){const r=cw.getBoundingClientRect();svg.style.width=r.width+'px';svg.style.height=r.height+'px';}
+function activateText(tid,el){clearAll();aT=tid;el.classList.add('lit');sizeSvg();const cs=TC[tid]||[];document.querySelectorAll('.ctag').forEach(t=>{if(!cs.includes(t.dataset.c))t.classList.add('dim');});cs.forEach(cid=>{const cn=document.getElementById('cn-'+cid);if(cn){cn.classList.add('active');line(ctr(el),ctr(cn),CC[cid]);}});}
+function activateConcept(cid,el){clearAll();aC=cid;el.classList.add('active');sizeSvg();Object.entries(TC).forEach(([tid,cs])=>{if(cs.includes(cid)){const te=document.querySelector(`[data-t="${tid}"]`);if(te){te.classList.add('lit');line(ctr(el),ctr(te),CC[cid]);}}});document.querySelectorAll('.ctag').forEach(t=>{if(t.dataset.c!==cid)t.classList.add('dim');});}
+document.querySelectorAll('.ti').forEach(el=>{el.addEventListener('click',e=>{e.stopPropagation();const tid=el.dataset.t;if(aT===tid){clearAll();return;}activateText(tid,el);});});
+document.querySelectorAll('.cn').forEach(el=>{el.addEventListener('click',e=>{e.stopPropagation();const cid=el.dataset.c;if(aC===cid){clearAll();return;}activateConcept(cid,el);});});
+document.querySelectorAll('.ctag').forEach(el=>{el.addEventListener('click',e=>{e.stopPropagation();const cid=el.dataset.c,cn=document.getElementById('cn-'+cid);if(cn){if(aC===cid){clearAll();return;}activateConcept(cid,cn);}});});
+document.addEventListener('click',clearAll);
+window.addEventListener('resize',clearAll);
+</script>
+</body>
+</html>
